@@ -21,6 +21,7 @@ pypy2.7-v7.3.22-win64	https://downloads.python.org/pypy/pypy2.7-v7.3.22-win64.zi
 pypy2.7-v7.3.23-win64	https://downloads.python.org/pypy/pypy2.7-v7.3.23-win64.zip	005fda0a46e0e3f34476967c27e9f7f80d8b60a1095a2cda380e5eb47c3733ef
 pypy2.7-v8.0.0-win64	https://downloads.python.org/pypy/pypy2.7-v8.0.0-win64.zip	185abbe3186e44966a771adcb7f652e2d1710b52202ee38edc8577152216da43
 pypy2.7-v8.0.1-win64	https://downloads.python.org/pypy/pypy2.7-v8.0.1-win64.zip	d06e1002da1c6c7be4c69593fe359045bffd74590b265f7442217693832ecd93
+pypy2.7-v8.1.1-win64	https://downloads.python.org/pypy/pypy2.7-v8.1.1-win64.zip	59bb8a0ec7d42bb0fbf45eee84a405d518a30d6e210fd0e8746f390788a85f84
 pypy3.7-v7.3.4-win64	https://downloads.python.org/pypy/pypy3.7-v7.3.4-win64.zip	0ff4e4653f1ff0653f105680eb101c64c857fa8f828a54a61b02f65c94b5d262
 pypy3.7-v7.3.5-win64	https://downloads.python.org/pypy/pypy3.7-v7.3.5-win64.zip	072bd22427178dc4e65d961f50281bd2f56e11c4e4d9f16311c703f69f46ae24
 pypy3.7-v7.3.6-win64	https://downloads.python.org/pypy/pypy3.7-v7.3.6-win64.zip	341e69a369da5a1f4f69dbbd47e7dff5e745439b203e28c7afcf98308a24b003
@@ -60,3 +61,4 @@ pypy3.11-v8.0.0-win64	https://downloads.python.org/pypy/pypy3.11-v8.0.0-win64.zi
 pypy3.11-v8.0.1-win64	https://downloads.python.org/pypy/pypy3.11-v8.0.1-win64.zip	cba5f9e9543c679ea5d31b6c81b7a6667d836e3c18bf3eb6cb8c72147f829896
 pypy3.12-v8.0.0-win64	https://downloads.python.org/pypy/pypy3.12-v8.0.0-win64.zip	0ccfe530cf22330bd225c561bb41b6200a759d96a15847c541d4b98859adaf3f
 pypy3.12-v8.0.1-win64	https://downloads.python.org/pypy/pypy3.12-v8.0.1-win64.zip	225aa62deed1a624c86d5ffd03cc34615ff927b095d8508ad82593ee23ddce91
+pypy3.12-v8.1.1-win64	https://downloads.python.org/pypy/pypy3.12-v8.1.1-win64.zip	39b99a9d44966eb7e3daddb62263667d36015d8a6cb781f66a98e9e5c6791db7
